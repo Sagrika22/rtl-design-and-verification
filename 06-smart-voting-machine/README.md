@@ -22,3 +22,10 @@ A hierarchical digital voting system built in Verilog by integrating four reusab
 * `voting_tb.v` – Self-checking Verilator testbench
 * `run.sh` – Compilation and simulation script
 * `view.gtkw` – Pre-configured GTKWave signal layout
+
+## Tools Used
+
+* **Hardware Description Language:** Verilog HDL
+* **Simulation & Compilation:** Verilator
+* **Waveform Debugging:** GTKWave
+* **Automation & Environment:** Linux Bash Shell, GVim
