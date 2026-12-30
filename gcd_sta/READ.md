@@ -39,10 +39,18 @@ Step 2: Static Timing Analysis (OpenSTA)
 1. Load Design & Constraints: OpenSTA loads osu018_stdcells.lib, links GCD_netlist.v, and applies GCD.sdc (10 ns / 100 MHz clock period, input/output delays, transition slews, and 4 pF pin loads).
 2. Timing Sign-Off: report_checks -path_delay min_max verifies worst-case setup (max) and hold (min) paths across register-to-register logic.
 
-
 Repository Files
 
 • GCD.v — 32-bit RTL Verilog source code.
 • GCD_netlist.v — Synthesized gate-level Verilog netlist (osu018).
 • GCD.sdc — Timing constraints file (10 ns clock period).
 • timing_report.txt — OpenSTA timing path report (+0.37 ns hold slack MET).
+
+## Tools & Technologies Used
+* **Hardware Description Language:** Verilog HDL
+* **Logic Synthesis:** Yosys (Open SYnthesis Suite)
+* **Static Timing Analysis (STA):** OpenSTA
+* **Standard Cell Library / PDK:** OSU 180nm (`osu018_stdcells.lib`)
+* **Timing Constraints Format:** Synopsys Design Constraints (`.sdc`)
+* **Schematic Visualization:** Graphviz / `xdot`
+* **Environment:** Linux 
