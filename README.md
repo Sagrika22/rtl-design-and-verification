@@ -28,10 +28,10 @@ Folder	Project / Module	Focus Area	Key Tools & Artifacts
 
 EDA Toolchain & PDK
 
-• RTL Simulation & Waveform Viewing: Verilator, GTKWave
+• RTL Simulation & Waveform Viewing: Verilator, Icarus Verilog, GTKWave
 • Logic Synthesis: Yosys
 • Static Timing Analysis (STA): OpenSTA
-• Place & Route (RTL-to-GDSII): OpenLane 
+• Place & Route (RTL-to-GDSII): OpenLane / OpenROAD
 • Physical Verification & Layout Inspection: KLayout, Magic, Netgen (DRC & LVS)
 • Process Design Kit: SkyWater 130nm (sky130A)
 
@@ -43,3 +43,8 @@ Quick Reference: Key File Formats Used
 • pin_order.cfg — Custom I/O pin placement constraints around the chip boundary.
 • .def / .gds — Placed/routed physical design exchange files and final foundry-ready GDSII mask layouts.
 
+How to Add Future Labs
+
+1. Create a numbered folder (10-<project-name>).
+2. Include clean source files (.v, .sdc, config.json), key reports (timing, synthesis stats, DRC/LVS), and layout screenshots.
+3. Keep temporary build/waveform binaries (obj_dir/, *.vcd) excluded via .gitignore.
