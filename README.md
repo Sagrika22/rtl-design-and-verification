@@ -41,8 +41,4 @@ A personal engineering logbook and repository of digital RTL designs, verificati
 
 ---
 
-## How to Add Future Labs
 
-1. Create a numbered folder (`10-<project-name>`).
-2. Include clean source files (`.v`, `.sdc`, `config.json`), key reports (timing, synthesis stats, DRC/LVS), and layout screenshots.
-3. Keep temporary build/waveform binaries (`obj_dir/`, `*.vcd`) excluded via `.gitignore`.
